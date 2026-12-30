@@ -1,0 +1,11 @@
+*.exe
+*.zip
+*.pfx
+*.key
+*.p12
+*.cur
+*.ani
+.env*
+.vs/
+bin/
+obj/
